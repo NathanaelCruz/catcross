@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Builds
+dist/
+dist-ssr/
+
+# Variáveis de ambiente (segredos) — use os .env.example
+.env
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Ferramentas locais
+.claude/

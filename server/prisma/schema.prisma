@@ -1,0 +1,43 @@
+// ============================================================================
+// SCHEMA DO PRISMA — a "planta baixa" do banco de dados
+// ----------------------------------------------------------------------------
+// A partir deste arquivo o Prisma faz 3 coisas:
+//   1. `prisma migrate dev`  -> cria/atualiza as TABELAS no Postgres
+//   2. `prisma generate`     -> gera um CLIENTE TypeScript com autocomplete
+//   3. `prisma studio`       -> abre uma UI web pra ver/editar os dados
+// ============================================================================
+
+// "generator" = o que o Prisma vai gerar a partir deste schema.
+// Aqui: o Prisma Client (a lib TS que usamos no código pra falar com o banco).
+generator client {
+  provider = "prisma-client-js"
+}
+
+// "datasource" = ONDE fica o banco e QUAL banco é.
+// A URL de conexão fica no .env (nunca comitamos senha no código).
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ----------------------------------------------------------------------------
+// MODELOS = cada "model" vira uma TABELA no banco.
+// Cada campo vira uma COLUNA. Os atributos com @ configuram a coluna.
+// ----------------------------------------------------------------------------
+
+/// Um placar (score) de uma partida do jogo.
+model Score {
+  id         Int      @id @default(autoincrement()) // chave primária, auto-incremento
+  player     String   @db.VarChar(30)               // nome/apelido do jogador
+  points     Int                                     // pontos da partida
+  level      Int      @default(1)                    // nível que a gata alcançou
+  wave       Int      @default(1)                    // até qual onda chegou
+  won        Boolean  @default(false)                // chegou ao nível 50 (venceu)?
+  durationMs Int?                                     // tempo até vencer (ms); null se não venceu
+  createdAt  DateTime @default(now())                // preenchido automaticamente
+
+  // Ranking: vencedores primeiro, e entre eles o mais RÁPIDO na frente.
+  @@index([won, durationMs])
+  @@index([points])
+  @@map("scores") // nome real da tabela no banco (minúsculo/plural)
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Chão tier 3 (níveis 30–39): tom lava/vulcão. -->
+  <rect width="64" height="64" fill="#2a1414"/>
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#4a241c" stroke-width="1.5"/>
+  <circle cx="16" cy="20" r="1.5" fill="#3a1c18"/>
+  <circle cx="46" cy="42" r="1.5" fill="#3a1c18"/>
+  <circle cx="52" cy="14" r="1" fill="#3a1c18"/>
+  <path d="M26 46 l7 5" stroke="#3a1c18" stroke-width="1" fill="none"/>
+  <path d="M38 24 l5 -4" stroke="#3a1c18" stroke-width="1" fill="none"/>
+</svg>

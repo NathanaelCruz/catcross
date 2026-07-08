@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Tile de chão (repetido no fundo). A borda forma uma grade quando ladrilhado. -->
+  <rect width="64" height="64" fill="#20203a"/>
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#2a2a4a" stroke-width="1.5"/>
+  <!-- detalhezinhos sutis (pedrinhas/rachaduras) -->
+  <circle cx="16" cy="20" r="1.5" fill="#282844"/>
+  <circle cx="46" cy="42" r="1.5" fill="#282844"/>
+  <circle cx="52" cy="14" r="1" fill="#282844"/>
+  <path d="M26 46 l7 5" stroke="#282844" stroke-width="1" fill="none"/>
+  <path d="M38 24 l5 -4" stroke="#282844" stroke-width="1" fill="none"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- CHEFE: gato laranja de armadura. -->
+  <!-- cauda -->
+  <path d="M50 46 q12 -2 9 -16 q-1 -5 -6 -4 q4 3 3 9 q-1 7 -8 6 z" fill="#e8873a"/>
+  <!-- corpo laranja -->
+  <ellipse cx="32" cy="44" rx="17" ry="15" fill="#e8873a"/>
+  <!-- peitoral (armadura) -->
+  <path d="M22 41 q10 9 20 0 q0 12 -10 15 q-10 -3 -10 -15 z" fill="#9aa3ad" stroke="#6b737d" stroke-width="2"/>
+  <line x1="32" y1="43" x2="32" y2="55" stroke="#6b737d" stroke-width="1.5"/>
+  <!-- patinhas -->
+  <ellipse cx="24" cy="57" rx="4" ry="3" fill="#f0a460"/>
+  <ellipse cx="40" cy="57" rx="4" ry="3" fill="#f0a460"/>
+  <!-- orelhas -->
+  <path d="M16 16 L22 30 L30 22 Z" fill="#e8873a"/>
+  <path d="M48 16 L42 30 L34 22 Z" fill="#e8873a"/>
+  <!-- cabeça laranja -->
+  <circle cx="32" cy="28" r="16" fill="#e8873a"/>
+  <!-- focinho claro -->
+  <path d="M32 30 q-9 0 -9 8 q0 6 9 6 q9 0 9 -6 q0 -8 -9 -8 z" fill="#f7c89a"/>
+  <!-- capacete (cúpula de metal na parte de cima) -->
+  <path d="M16 28 A16 16 0 0 1 48 28 Z" fill="#9aa3ad" stroke="#6b737d" stroke-width="2"/>
+  <line x1="17" y1="28" x2="47" y2="28" stroke="#6b737d" stroke-width="2.5"/>
+  <!-- espigão do capacete -->
+  <path d="M32 5 L28 14 L36 14 Z" fill="#c0392b"/>
+  <!-- olhos ferozes -->
+  <ellipse cx="25" cy="32" rx="4" ry="4.5" fill="#ffcf33"/>
+  <ellipse cx="39" cy="32" rx="4" ry="4.5" fill="#ffcf33"/>
+  <ellipse cx="25" cy="32" rx="1.5" ry="4" fill="#1a1a1a"/>
+  <ellipse cx="39" cy="32" rx="1.5" ry="4" fill="#1a1a1a"/>
+  <!-- nariz e boca -->
+  <path d="M29 37 L35 37 L32 40 Z" fill="#c0392b"/>
+  <path d="M32 40 q-3 3 -6 1 M32 40 q3 3 6 1" stroke="#a33322" stroke-width="1.2" fill="none"/>
+  <!-- bigodes -->
+  <g stroke="#7a4a22" stroke-width="1">
+    <line x1="21" y1="36" x2="11" y2="34"/>
+    <line x1="43" y1="36" x2="53" y2="34"/>
+  </g>
+</svg>

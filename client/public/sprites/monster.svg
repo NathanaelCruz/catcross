@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Monstrinho slime (inimigo). -->
+  <!-- Sombra -->
+  <ellipse cx="32" cy="56" rx="18" ry="4" fill="#00000022"/>
+
+  <!-- Corpo (gota/slime roxo) -->
+  <path d="M32 8
+           C18 8 12 26 12 40
+           C12 52 21 56 32 56
+           C43 56 52 52 52 40
+           C52 26 46 8 32 8 Z"
+        fill="#8a5cf6" stroke="#6a3fd6" stroke-width="2"/>
+  <!-- Brilho -->
+  <path d="M24 18 q-4 8 -3 16 q3 -6 6 -8 q-2 -5 -3 -8 z" fill="#a984ff" opacity="0.7"/>
+
+  <!-- Olhos -->
+  <circle cx="25" cy="34" r="6" fill="#ffffff"/>
+  <circle cx="39" cy="34" r="6" fill="#ffffff"/>
+  <circle cx="26" cy="35" r="3" fill="#1a1a1a"/>
+  <circle cx="40" cy="35" r="3" fill="#1a1a1a"/>
+
+  <!-- Boca com dentinhos -->
+  <path d="M24 44 q8 7 16 0 z" fill="#3a1d6e"/>
+  <path d="M27 44 l2 4 l2 -4 z M33 44 l2 4 l2 -4 z" fill="#ffffff"/>
+</svg>

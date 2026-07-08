@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Chão tier 5 (nível 50): tom dourado/final. -->
+  <rect width="64" height="64" fill="#2a2410"/>
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#4a4020" stroke-width="1.5"/>
+  <circle cx="16" cy="20" r="1.5" fill="#3a3218"/>
+  <circle cx="46" cy="42" r="1.5" fill="#3a3218"/>
+  <circle cx="52" cy="14" r="1" fill="#3a3218"/>
+  <path d="M26 46 l7 5" stroke="#3a3218" stroke-width="1" fill="none"/>
+  <path d="M38 24 l5 -4" stroke="#3a3218" stroke-width="1" fill="none"/>
+</svg>

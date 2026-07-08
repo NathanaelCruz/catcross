@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Monstro RÁPIDO (fraco): bola vermelha espinhuda e brava. -->
+  <ellipse cx="32" cy="56" rx="13" ry="3" fill="#00000022"/>
+  <!-- espinhos -->
+  <g fill="#b83228">
+    <path d="M32 3 L38 20 L26 20 Z"/>
+    <path d="M61 34 L44 40 L44 28 Z"/>
+    <path d="M3 34 L20 28 L20 40 Z"/>
+    <path d="M32 63 L26 48 L38 48 Z"/>
+    <path d="M53 13 L42 24 L50 30 Z"/>
+    <path d="M11 13 L22 24 L14 30 Z"/>
+    <path d="M53 55 L42 44 L50 38 Z"/>
+    <path d="M11 55 L22 44 L14 38 Z"/>
+  </g>
+  <!-- corpo -->
+  <circle cx="32" cy="34" r="17" fill="#e85c4a" stroke="#b83228" stroke-width="2"/>
+  <!-- olhos bravos -->
+  <circle cx="26" cy="33" r="5" fill="#ffffff"/>
+  <circle cx="38" cy="33" r="5" fill="#ffffff"/>
+  <circle cx="27" cy="34" r="2.5" fill="#1a1a1a"/>
+  <circle cx="39" cy="34" r="2.5" fill="#1a1a1a"/>
+  <path d="M21 27 l8 3" stroke="#7a1e16" stroke-width="2.5" fill="none"/>
+  <path d="M43 27 l-8 3" stroke="#7a1e16" stroke-width="2.5" fill="none"/>
+  <!-- boca -->
+  <path d="M26 41 q6 5 12 0 z" fill="#3a0f0a"/>
+</svg>

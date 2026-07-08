@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Chão tier 4 (níveis 40–49): tom gelo/água. -->
+  <rect width="64" height="64" fill="#142430"/>
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#1e3a4a" stroke-width="1.5"/>
+  <circle cx="16" cy="20" r="1.5" fill="#1a3240"/>
+  <circle cx="46" cy="42" r="1.5" fill="#1a3240"/>
+  <circle cx="52" cy="14" r="1" fill="#1a3240"/>
+  <path d="M26 46 l7 5" stroke="#1a3240" stroke-width="1" fill="none"/>
+  <path d="M38 24 l5 -4" stroke="#1a3240" stroke-width="1" fill="none"/>
+</svg>

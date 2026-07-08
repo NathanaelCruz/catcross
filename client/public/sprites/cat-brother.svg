@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Irmão frajola (o ESPECIAL) — igual à gata, mas com OLHOS AMARELOS. -->
+  <!-- Cauda -->
+  <path d="M50 46 q12 -2 9 -16 q-1 -5 -6 -4 q4 3 3 9 q-1 7 -8 6 z" fill="#1a1a1a"/>
+
+  <!-- Corpo (preto) -->
+  <ellipse cx="32" cy="44" rx="17" ry="15" fill="#1a1a1a"/>
+  <ellipse cx="32" cy="48" rx="8" ry="10" fill="#f7f7f7"/>
+  <ellipse cx="24" cy="57" rx="4" ry="3" fill="#f7f7f7"/>
+  <ellipse cx="40" cy="57" rx="4" ry="3" fill="#f7f7f7"/>
+
+  <!-- Orelhas -->
+  <path d="M16 16 L22 30 L30 22 Z" fill="#1a1a1a"/>
+  <path d="M48 16 L42 30 L34 22 Z" fill="#1a1a1a"/>
+  <path d="M19 19 L23 27 L27 23 Z" fill="#ff9ec2"/>
+  <path d="M45 19 L41 27 L37 23 Z" fill="#ff9ec2"/>
+
+  <!-- Cabeça -->
+  <circle cx="32" cy="27" r="16" fill="#1a1a1a"/>
+  <path d="M32 20 q-11 0 -11 11 q0 9 11 9 q11 0 11 -9 q0 -11 -11 -11 z" fill="#f7f7f7"/>
+
+  <!-- Olhos AMARELOS (marca do irmão) -->
+  <ellipse cx="25" cy="26" rx="4" ry="5" fill="#ffd23f"/>
+  <ellipse cx="39" cy="26" rx="4" ry="5" fill="#ffd23f"/>
+  <ellipse cx="25" cy="26" rx="1.4" ry="4.5" fill="#1a1a1a"/>
+  <ellipse cx="39" cy="26" rx="1.4" ry="4.5" fill="#1a1a1a"/>
+
+  <!-- Nariz e boca -->
+  <path d="M29 32 L35 32 L32 35 Z" fill="#ff7ca8"/>
+  <path d="M32 35 q-3 3 -6 1 M32 35 q3 3 6 1" stroke="#c26a8a" stroke-width="1.2" fill="none"/>
+
+  <!-- Bigodes -->
+  <g stroke="#d9d9d9" stroke-width="1">
+    <line x1="21" y1="31" x2="10" y2="29"/>
+    <line x1="21" y1="33" x2="10" y2="34"/>
+    <line x1="43" y1="31" x2="54" y2="29"/>
+    <line x1="43" y1="33" x2="54" y2="34"/>
+  </g>
+</svg>

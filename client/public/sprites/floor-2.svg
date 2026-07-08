@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Chão tier 2 (níveis 20–29): tom caverna/pedra roxa. -->
+  <rect width="64" height="64" fill="#262230"/>
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#3a3348" stroke-width="1.5"/>
+  <circle cx="16" cy="20" r="1.5" fill="#322c40"/>
+  <circle cx="46" cy="42" r="1.5" fill="#322c40"/>
+  <circle cx="52" cy="14" r="1" fill="#322c40"/>
+  <path d="M26 46 l7 5" stroke="#322c40" stroke-width="1" fill="none"/>
+  <path d="M38 24 l5 -4" stroke="#322c40" stroke-width="1" fill="none"/>
+</svg>
